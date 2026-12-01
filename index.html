@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kit Orçamento Profissional para Gesseiros, Drywall e Pintores | R$ 19,90</title>
-<meta name="description" content="Planilha automática de preços, mensagens prontas para WhatsApp e modelo de orçamento em PDF + bônus de divulgação para captar potenciais clientes. Pagamento único de R$ 19,90 com garantia de 7 dias.">
+<meta name="description" content="Planilha automática de preços, mensagens prontas para WhatsApp, modelo de orçamento em PDF e o e-book Gesso Lucrativo para divulgar seu serviço na internet + bônus de divulgação. Pagamento único de R$ 19,90 com garantia de 7 dias.">
 <meta name="theme-color" content="#101114">
 <link rel="canonical" href="https://lukazdourado-boop.github.io/Kit-orcamento/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:site_name" content="Lucas Impact Mídia">
 <meta property="og:title" content="Kit Orçamento Profissional — saiba quanto cobrar e apresente orçamentos de empresa">
-<meta property="og:description" content="Planilha automática, mensagens prontas para WhatsApp, orçamento em PDF e bônus de divulgação. R$ 19,90, pagamento único, garantia de 7 dias.">
+<meta property="og:description" content="Planilha automática, mensagens prontas para WhatsApp, orçamento em PDF, e-book Gesso Lucrativo e bônus de divulgação. R$ 19,90, pagamento único, garantia de 7 dias.">
 <meta property="og:url" content="https://lukazdourado-boop.github.io/Kit-orcamento/">
 <meta property="og:image" content="https://lukazdourado-boop.github.io/Kit-orcamento/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -140,7 +140,7 @@ section{position:relative}
 .checks li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.4;color:#EDEEF1;font-weight:500}
 .ck{flex:none;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:rgba(25,199,106,.14);color:var(--green);margin-top:1px}
 .ck svg{width:13px;height:13px}
-.checks li.bn{color:var(--gold2)}
+.checks li.bn{color:var(--gold2);grid-column:1/-1}
 .checks li.bn .ck{background:rgba(245,189,66,.14);color:var(--gold)}
 .buy-row{display:flex;align-items:center;gap:22px;margin-top:30px;flex-wrap:wrap}
 .pr small{display:block;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);font-weight:600}
@@ -234,6 +234,35 @@ section{position:relative}
 .doc{background:#fff;border-radius:6px;box-shadow:0 30px 60px -20px rgba(0,0,0,.9),0 0 0 1px rgba(0,0,0,.05);overflow:hidden;aspect-ratio:1/1.32}
 .doc .q .qh{padding-top:16px}
 
+/* ---------- Prova real ---------- */
+.proof{background:radial-gradient(700px 500px at 85% 40%,rgba(245,189,66,.12),transparent 65%),linear-gradient(180deg,var(--bg),#13120e);overflow:hidden}
+.pg{display:grid;grid-template-columns:1fr 1.05fr;grid-template-areas:'head shots' 'body shots';column-gap:clamp(36px,6vw,80px);row-gap:0}
+.p-head{grid-area:head;align-self:end}
+.p-body{grid-area:body;align-self:start}
+.p-shots{grid-area:shots;align-self:center}
+.quote{position:relative;margin-top:26px;padding:22px 22px 20px 24px;border-radius:18px;background:rgba(245,189,66,.07);border:1px solid var(--line2);color:#fff;font-size:clamp(17px,1.6vw,19px);line-height:1.55;font-weight:500}
+.quote::before{content:"“";position:absolute;top:-22px;left:16px;font:800 72px/1 var(--head);color:var(--gold)}
+.quote b{color:var(--gold2)}
+.quote cite{display:block;margin-top:12px;font-style:normal;font-size:14px;color:var(--mut);font-weight:600}
+.facts{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.facts li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.45}
+.facts .ck{background:rgba(245,189,66,.14);color:var(--gold)}
+.proof .btn{margin-top:30px}
+.proofs{display:flex;gap:26px;justify-content:center;align-items:flex-start;padding-bottom:30px}
+.shot{position:relative;margin:0;width:min(290px,48%);flex:none}
+.shot:first-child{transform:rotate(-3deg)}
+.shot:last-child{transform:rotate(3deg) translateY(44px)}
+.shot a{display:block;text-decoration:none}
+.shot .scr{aspect-ratio:9/16.6;background:#efe7dd}
+.shot .scr img{width:100%;height:100%;object-fit:cover;object-position:top}
+.shot .phone .scr::before{display:none}
+.shot figcaption{position:absolute;left:50%;bottom:-18px;translate:-50% 0;z-index:3;display:flex;align-items:center;gap:8px;padding:9px 14px;border-radius:12px;background:var(--gold);color:#2a1d00;font:800 13px/1.2 var(--head);white-space:nowrap;box-shadow:0 14px 30px -10px rgba(245,189,66,.7)}
+.shot figcaption svg{width:16px;height:16px}
+.shot figcaption.dk{background:#22242a;color:#fff;border:1px solid var(--line2);box-shadow:0 14px 30px -12px rgba(0,0,0,.8)}
+.shot figcaption.dk svg{color:var(--gold)}
+.swipe{display:none}
+.proof .disclaim{text-align:left;margin-top:18px;font-size:13px}
+
 /* ---------- Kit (cards) ---------- */
 .cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .card{position:relative;display:flex;flex-direction:column;border-radius:var(--r);background:linear-gradient(180deg,var(--g1),#15161a);border:1px solid var(--line);overflow:hidden;transition:transform .4s var(--ease),border-color .4s,box-shadow .4s}
@@ -250,6 +279,21 @@ section{position:relative}
 .num-l{display:inline-flex;align-items:center;gap:10px;font:700 12px/1 Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:12px}
 .num-l b{font:800 12px/1 var(--head);padding:5px 8px;border-radius:7px;background:rgba(245,189,66,.12)}
 .card p{margin-top:10px;color:var(--mut);font-size:16px}
+
+/* e-book */
+.ebook{margin-top:22px;display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,5vw,64px);align-items:center;padding:clamp(26px,4vw,44px) clamp(24px,5vw,56px);border-radius:var(--r);border:1px solid var(--line2);background:radial-gradient(60% 90% at 0% 50%,rgba(245,189,66,.14),transparent 70%),linear-gradient(180deg,#1c1d22,#15161a);transition:transform .4s var(--ease),box-shadow .4s}
+.ebook:hover{transform:translateY(-4px);box-shadow:0 30px 60px -30px rgba(245,189,66,.35)}
+.ebook p{margin-top:10px;color:var(--txt);font-size:16.5px;max-width:560px}
+.ebook .tagb{display:inline-block;margin-left:8px;vertical-align:middle;font:800 10px/1 var(--head);letter-spacing:.14em;padding:5px 7px;border-radius:6px;background:var(--gold);color:#2a1d00}
+.ebook ul{list-style:none;padding:0;margin:16px 0 0;display:flex;flex-wrap:wrap;gap:8px 18px}
+.ebook li{display:flex;gap:8px;align-items:center;font-size:14.5px;color:#fff;font-weight:500}
+.ebook li svg{width:15px;height:15px;color:var(--gold)}
+.book{position:relative;width:clamp(150px,17vw,200px);aspect-ratio:3/4;border-radius:3px 10px 10px 3px;padding:18px 16px;display:flex;flex-direction:column;background:radial-gradient(80% 60% at 70% 20%,rgba(255,255,255,.08),transparent 60%),linear-gradient(150deg,#16295a,#0a1430);color:#fff;transform:perspective(900px) rotateY(-16deg) rotateZ(-1deg);box-shadow:16px 24px 40px -10px rgba(0,0,0,.85),0 0 50px -10px rgba(245,189,66,.35);overflow:hidden}
+.book::before{content:"";position:absolute;left:0;top:0;bottom:0;width:9px;background:linear-gradient(90deg,rgba(0,0,0,.45),rgba(255,255,255,.08),transparent)}
+.book small{font:700 8.5px/1.2 Inter,sans-serif;letter-spacing:.18em;color:#cfd7ea;text-transform:uppercase}
+.book b{display:block;margin-top:auto;font:800 clamp(22px,2.4vw,28px)/.95 var(--head);letter-spacing:-.01em;background:linear-gradient(180deg,#FFE7A8,#F5BD42 55%,#B98015);-webkit-background-clip:text;background-clip:text;color:transparent}
+.book span{display:block;margin-top:8px;font:600 clamp(9px,.9vw,11px)/1.3 Inter,sans-serif;color:#fff}
+.book i{display:block;margin:14px -16px -18px;padding:8px 16px;background:linear-gradient(90deg,#B98015,#F5BD42);color:#1d1400;font:800 7.5px/1.25 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;font-style:normal}
 
 /* ---------- Bônus ---------- */
 .bonus{background:radial-gradient(800px 500px at 15% 0%,rgba(245,189,66,.12),transparent 60%),var(--bg);overflow:hidden}
@@ -483,6 +527,18 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
  .stats div{padding:18px}
  .stats b{font-size:28px}
  .bg2{grid-template-columns:1fr}
+ .pg{grid-template-columns:1fr;grid-template-areas:'head' 'shots' 'body';row-gap:18px}
+ .proofs{justify-content:flex-start;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;margin:0 -20px;padding:14px 20px 40px;gap:16px}
+ .proofs::-webkit-scrollbar{display:none}
+ .shot{width:78%;max-width:320px;scroll-snap-align:center}
+ .shot:first-child,.shot:last-child{transform:none}
+ .swipe{display:flex;align-items:center;justify-content:center;gap:8px;font-size:13px;color:var(--mut);margin-top:-14px}
+ .swipe svg{width:16px;height:16px;color:var(--gold)}
+ .ebook{grid-template-columns:1fr;justify-items:center;text-align:center}
+ .book{width:160px}
+ .book b{font-size:20px}
+ .ebook ul{justify-content:center}
+ .ebook p{margin-inline:auto}
  .bphoto{min-height:0;aspect-ratio:16/12}
  .clear{grid-template-columns:1fr}
  .clear .goal{border-right:0;border-bottom:1px solid var(--line);padding:0 0 16px;flex-direction:row;align-items:center;gap:14px}
@@ -575,6 +631,8 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
   <symbol id="i-target" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></g></symbol>
   <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6.1L12 16.8l-5.4 2.9 1.1-6.1-4.5-4.2 6.1-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></symbol>
   <symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></g></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H20v-5M8 7.5h8M8 11h5"/></g></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.6z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z"/></g></symbol>
   <symbol id="i-bolt" viewBox="0 0 22 38"><path d="M13 0H4L0 20h7L3 38 22 14h-9z" fill="currentColor"/></symbol>
  </defs>
 </svg>
@@ -605,6 +663,7 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
     <li><span class="ck"><svg><use href="#i-check"/></svg></span>Planilha automática para calcular seus preços.</li>
     <li><span class="ck"><svg><use href="#i-check"/></svg></span>Mensagens prontas para negociar pelo WhatsApp.</li>
     <li><span class="ck"><svg><use href="#i-check"/></svg></span>Modelo profissional de orçamento em PDF.</li>
+    <li><span class="ck"><svg><use href="#i-check"/></svg></span>E-book Gesso Lucrativo: aprenda a divulgar seu serviço na internet.</li>
     <li class="bn"><span class="ck"><svg><use href="#i-check"/></svg></span>Bônus de divulgação para atrair potenciais clientes.</li>
    </ul>
    <div class="buy-row">
@@ -640,10 +699,46 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
 
  <div class="wrap">
   <div class="stats rv" aria-label="Resumo da oferta">
-   <div><b>3</b><span>ferramentas prontas para usar</span></div>
+   <div><b>4</b><span>materiais: 3 ferramentas + e-book</span></div>
    <div><b>+1</b><span>bônus de divulgação para captar interessados</span></div>
    <div><b>7 dias</b><span>de garantia para conhecer o kit</span></div>
    <div><b>1x</b><span>pagamento único, sem mensalidade</span></div>
+  </div>
+ </div>
+</section>
+
+<!-- ================= PROVA REAL ================= -->
+<section class="band proof grain" id="prova" aria-labelledby="h-prova">
+ <div class="wrap pg">
+  <div class="p-head rv">
+   <span class="eyebrow">Na prática</span>
+   <h2 id="h-prova">Olha só essas <span class="gd">duas conversas.</span></h2>
+  </div>
+  <div class="p-body rv">
+   <div class="quote">Um orçamento de <b>R$ 4.500</b> chegou direto no meu WhatsApp, vindo de um anúncio do meu serviço na internet, depois que eu aprendi a divulgar o meu trabalho. <b>É isso que você vai aprender no e-book que vem no kit.</b><cite>— Lucas, criador do kit · Lucas Impact Mídia</cite></div>
+   <ul class="facts">
+    <li><span class="ck"><svg><use href="#i-check"/></svg></span><span>Cliente chegou pelo anúncio e fechou o gesso 3D <b>com a pintura por R$ 4.500</b>.</span></li>
+    <li><span class="ck"><svg><use href="#i-check"/></svg></span><span>Outro cliente voltou pedindo <b>mais 2 m² de onda 3D</b> para outra parede.</span></li>
+   </ul>
+   <a class="btn lg buy" href="https://pay.kiwify.com.br/Ai8bMhj">Quero aprender a divulgar<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+   <p class="disclaim">Conversas reais do autor, com nome, número e foto dos clientes ocultados. Resultado individual: depende da sua região, do seu serviço e do seu atendimento. Não é garantia de ganhos.</p>
+  </div>
+  <div class="p-shots rv" style="--d:.12s">
+   <div class="proofs">
+    <figure class="shot">
+     <a href="assets/prova-orcamento-4500.webp" target="_blank" rel="noopener" aria-label="Ampliar conversa: cliente fecha R$ 4.500 com a pintura">
+      <div class="phone"><div class="scr"><img src="assets/prova-orcamento-4500.webp" width="620" height="1114" loading="lazy" decoding="async" alt="Conversa real no WhatsApp: cliente escreve 'Fecha 4500 com a pintura' e o profissional responde 'Pode ser', depois de receber fotos dos modelos de gesso 3D"></div></div>
+     </a>
+     <figcaption><svg aria-hidden="true"><use href="#i-check"/></svg>Fechou R$ 4.500 com pintura</figcaption>
+    </figure>
+    <figure class="shot">
+     <a href="assets/prova-cliente-onda3d.webp" target="_blank" rel="noopener" aria-label="Ampliar conversa: cliente pede mais 2 m² de onda 3D">
+      <div class="phone"><div class="scr"><img src="assets/prova-cliente-onda3d.webp" width="620" height="1164" loading="lazy" decoding="async" alt="Conversa real no WhatsApp: cliente pergunta se há mais 2 metros quadrados do modelo onda 3D para colocar na parede da mesa"></div></div>
+     </a>
+     <figcaption class="dk"><svg aria-hidden="true"><use href="#i-wa"/></svg>Cliente pedindo mais 2 m²</figcaption>
+    </figure>
+   </div>
+   <p class="swipe"><svg aria-hidden="true"><use href="#i-arrow"/></svg>Arraste para ver a outra conversa · toque para ampliar</p>
   </div>
  </div>
 </section>
@@ -743,6 +838,16 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
     </div>
    </article>
   </div>
+
+  <article class="ebook rv">
+   <div class="book" role="img" aria-label="Capa do e-book Gesso Lucrativo"><small>E-book</small><b>GESSO<br>LUCRATIVO</b><span>20 Dicas para Gesseiros Conseguirem Mais Clientes Pela Internet</span><i>Guia prático para encher sua agenda de serviços</i></div>
+   <div>
+    <span class="num-l"><b>04</b>E-book incluso<span class="tagb">NOVO</span></span>
+    <h3 style="font-size:clamp(22px,2.4vw,28px)">Gesso Lucrativo: aprenda a divulgar seu serviço na internet</h3>
+    <p>20 dicas práticas para gesseiros, drywall e pintores conseguirem mais clientes pela internet. É o caminho que eu uso para receber pedidos de orçamento no WhatsApp, como as conversas que você viu acima.</p>
+    <ul><li><svg aria-hidden="true"><use href="#i-check"/></svg>20 dicas com passo a passo</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Linguagem simples, direto ao ponto</li><li><svg aria-hidden="true"><use href="#i-check"/></svg>Lê pelo celular</li></ul>
+   </div>
+  </article>
  </div>
 </section>
 
@@ -995,6 +1100,7 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
      <li><span class="ii"><svg aria-hidden="true"><use href="#i-calc"/></svg></span><span>Planilha automática de preços<small>Saiba quanto cobrar por m²</small></span></li>
      <li><span class="ii"><svg aria-hidden="true"><use href="#i-chat"/></svg></span><span>Mensagens prontas para WhatsApp<small>Valores, negociação, objeções e acompanhamento</small></span></li>
      <li><span class="ii"><svg aria-hidden="true"><use href="#i-file"/></svg></span><span>Modelo profissional de orçamento<small>Com sua marca, 3 opções, envio em PDF</small></span></li>
+     <li><span class="ii"><svg aria-hidden="true"><use href="#i-book"/></svg></span><span>E-book Gesso Lucrativo<small>20 dicas para divulgar seu serviço na internet</small></span></li>
      <li class="bn"><span class="ii"><svg aria-hidden="true"><use href="#i-gift"/></svg></span><span>Bônus de divulgação<small>Captação de potenciais clientes</small></span><span class="tagb">BÔNUS</span></li>
     </ul>
    </div>
@@ -1047,10 +1153,11 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
    <h2 id="h-faq">Perguntas frequentes</h2>
   </div>
   <div class="faq rv">
-   <details><summary>O kit funciona pelo celular?<i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Sim. Os materiais abrem no celular: você consegue preencher a planilha, copiar as mensagens e editar o orçamento por ele. No computador fica ainda mais confortável, mas não é obrigatório.</p></div></details>
+   <details><summary>O kit funciona pelo celular?<i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Sim. Os materiais abrem no celular: você consegue preencher a planilha, copiar as mensagens, editar o orçamento e ler o e-book por ele. No computador fica ainda mais confortável, mas não é obrigatório.</p></div></details>
    <details><summary>Preciso saber mexer em Excel?<i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Não. A planilha já vem com as contas prontas. Você só troca os números dos campos em amarelo (seus custos) e ela calcula o resto.</p></div></details>
    <details><summary>Como recebo o material?<i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Depois que o pagamento é confirmado, o acesso é enviado para o e-mail que você informou na compra. Se não encontrar, confira também as pastas de spam e promoções.</p></div></details>
    <details><summary>Posso editar o orçamento com minha própria marca?<i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Pode. O modelo tem espaço para o seu nome ou sua marca, seus contatos e os valores de cada opção. Depois é só salvar em PDF e enviar para o cliente.</p></div></details>
+   <details><summary>O que vem no e-book Gesso Lucrativo?<i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></summary><div class="ans"><p>São 20 dicas práticas, com passo a passo, para você divulgar seu serviço e conseguir mais clientes pela internet. É o que eu aplico no meu próprio trabalho com gesso 3D para receber pedidos de orçamento no WhatsApp.</p></div></details>
    <details><summary>Como funciona o bônus de divulgação?<i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></summary><div class="ans"><p>São feitas campanhas de divulgação na internet para alcançar pessoas interessadas em serviços de gesso, drywall e pintura. Os contatos captados são organizados e repassados conforme as condições da campanha, com meta de 50 contatos de potenciais clientes. As orientações do bônus chegam junto com o seu acesso.</p><p>São contatos de pessoas interessadas, não clientes garantidos nem serviços fechados. A negociação e o fechamento dependem do seu atendimento e do seu orçamento.</p></div></details>
    <details><summary>Os contatos são exclusivos?<i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Não há garantia de exclusividade. Os contatos podem ser compartilhados com outros profissionais, conforme as condições da campanha. Por isso faz diferença responder rápido e enviar um orçamento profissional — e é exatamente para isso que o kit serve.</p></div></details>
    <details><summary>O pagamento é mensal?<i><svg aria-hidden="true"><use href="#i-plus"/></svg></i></summary><div class="ans"><p>Não. É um pagamento único de R$ 19,90, no Pix ou no cartão. Sem mensalidade.</p></div></details>
