@@ -79,7 +79,6 @@ p{margin:0}
 .gd{color:var(--gold)}
 .topline{padding:96px 0 0;position:relative;z-index:2}
 .topline+.proof{padding-top:clamp(48px,6vw,72px)!important}
-@media (max-width:640px){.topline{padding-top:76px}.tl-kick{font-size:10.5px;letter-spacing:.08em;padding:8px 12px}}
 .tl-box{position:relative;max-width:980px;margin:0 auto;text-align:center;padding:clamp(26px,4.5vw,46px) clamp(16px,4vw,48px) clamp(22px,3.5vw,34px);border-radius:24px;background:radial-gradient(120% 140% at 50% 0%,rgba(245,189,66,.24),rgba(245,189,66,.05) 60%),#16171b;border:2px solid var(--gold);box-shadow:0 0 0 6px rgba(245,189,66,.10),0 18px 60px -12px rgba(245,189,66,.45);animation:tlglow 2.6s ease-in-out infinite}
 .tl-kick{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:#E53935;color:#fff;font:800 12.5px/1.2 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px;box-shadow:0 6px 20px -6px rgba(229,57,53,.7)}
 .tl-h{margin:0;font:800 clamp(30px,5.6vw,62px)/1.08 var(--head);letter-spacing:-.03em;color:#fff;text-transform:uppercase;text-wrap:balance}
@@ -89,6 +88,7 @@ p{margin:0}
 @keyframes tlglow{50%{box-shadow:0 0 0 10px rgba(245,189,66,.16),0 22px 70px -10px rgba(245,189,66,.65)}}
 @keyframes tlbounce{50%{transform:rotate(90deg) translateX(6px)}}
 @media (prefers-reduced-motion:reduce){.tl-box,.tl-down svg{animation:none}}
+@media (max-width:640px){.topline{padding-top:76px}.tl-kick{font-size:10.5px;letter-spacing:.08em;padding:8px 12px}}
 .wrap{width:min(var(--max),100% - 40px);margin-inline:auto}
 section{position:relative}
 .band{padding:clamp(76px,10vw,128px) 0}
