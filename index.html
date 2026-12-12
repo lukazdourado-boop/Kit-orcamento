@@ -714,9 +714,9 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
  <h1 class="tl-h">Não basta ser bom no que faz. <mark>Faça as pessoas certas conhecerem o seu trabalho.</mark></h1>
  <p class="tl-sub">Aperte o play e veja como <b>saber quanto cobrar</b>, <b>apresentar um orçamento de empresa</b> e <b>divulgar seu serviço na internet</b> pode abrir novas oportunidades de orçamento.</p>
  <div class="vwrap">
-  <div class="vbox" id="vbox">
-   <video id="vsl" src="assets/vsl-topo.mp4" poster="assets/vsl-poster.jpg" playsinline preload="metadata" controlslist="nodownload"></video>
-   <button class="vplay" id="vplay" type="button" aria-label="Assistir o vídeo"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></i>Toque para assistir com som</button>
+  <div class="vbox">
+   <video data-name="topo" src="assets/vsl-topo.mp4" poster="assets/vsl-poster.jpg" playsinline preload="metadata" controlslist="nodownload"></video>
+   <button class="vplay" type="button" aria-label="Assistir o vídeo"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></i>Toque para assistir com som</button>
   </div>
   <p class="vcap">▲ Assista até o final</p>
  </div>
@@ -990,6 +990,25 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
    </div>
   </div>
   <p class="center rv" style="margin-top:44px"><a class="btn lg buy" href="https://pay.kiwify.com.br/dvQrFSS">Quero trabalhar assim<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+ </div>
+</section>
+
+<!-- ================= VÍDEO: COMO FUNCIONA ================= -->
+<section class="band" id="video2" aria-labelledby="h-v2">
+ <div class="wrap center">
+  <div class="sh rv">
+   <span class="eyebrow">Veja na prática</span>
+   <h2 id="h-v2">Um orçamento bem apresentado muda a forma como o cliente <span class="gd">enxerga o seu trabalho.</span></h2>
+   <p class="lead">Assista e entenda, em poucos minutos, como o kit funciona: <b style="color:#fff">calcular o preço, responder o cliente e enviar o orçamento em PDF</b> com cara de empresa.</p>
+  </div>
+  <div class="vwrap rv">
+   <div class="vbox">
+    <video data-name="como-funciona" src="assets/vsl-como-funciona.mp4" poster="assets/vsl-poster2.jpg" playsinline preload="metadata" controlslist="nodownload"></video>
+    <button class="vplay" type="button" aria-label="Assistir o vídeo"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></i>Toque para assistir com som</button>
+   </div>
+   <p class="vcap">▲ Assista até o final</p>
+  </div>
+  <p class="rv" style="margin-top:28px"><a class="btn lg buy" href="https://pay.kiwify.com.br/dvQrFSS">Quero meu kit agora<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
  </div>
 </section>
 
@@ -1345,12 +1364,16 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
  if('ResizeObserver' in window){ var ro = new ResizeObserver(function(es){ es.forEach(function(e){ fit(e.target); }); }); scrs.forEach(function(el){ ro.observe(el); }); }
 
  /* Vídeo do topo: toque no botão inicia com som */
- var v=d.getElementById('vsl'), vb=d.getElementById('vbox'), vp=d.getElementById('vplay');
- if(v&&vp){
+ d.querySelectorAll('.vbox').forEach(function(vb){
+  var v=vb.querySelector('video'), vp=vb.querySelector('.vplay');
   vp.addEventListener('click',function(){ v.muted=false; v.controls=true; v.play(); });
-  v.addEventListener('play',function(){ vb.classList.add('playing'); if(typeof fbq==='function'&&!v._t){v._t=1;fbq('trackCustom','VideoPlay');} });
+  v.addEventListener('play',function(){
+   vb.classList.add('playing');
+   d.querySelectorAll('.vbox video').forEach(function(o){ if(o!==v) o.pause(); });
+   if(typeof fbq==='function'&&!v._t){v._t=1;fbq('trackCustom','VideoPlay',{video:v.getAttribute('data-name')});}
+  });
   v.addEventListener('ended',function(){ vb.classList.remove('playing'); });
- }
+ });
 
  /* Animações de entrada */
  var rv = d.querySelectorAll('.rv');
