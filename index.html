@@ -60,7 +60,7 @@ document.documentElement.classList.add('js');
  --bg:#101114;--g1:#191B20;--g2:#292C33;--g3:#3a3e47;
  --ink:#fff;--txt:#D5D8DE;--mut:#9CA1AB;
  --gold:#F5BD42;--gold2:#FFD87A;--goldd:#C8901C;
- --green:#19C76A;--green2:#2BE07F;--greenTxt:#06200F;
+ --green:#F5BD42;--green2:#FFD87A;--greenTxt:#101114;
  --line:rgba(255,255,255,.08);--line2:rgba(245,189,66,.28);
  --r:22px;--max:1180px;
  --head:"Manrope","Inter",system-ui,sans-serif;
@@ -80,7 +80,7 @@ p{margin:0}
 .topline{padding:96px 0 0;position:relative;z-index:2}
 .topline+.proof{padding-top:clamp(48px,6vw,72px)!important}
 .tl-box{position:relative;max-width:980px;margin:0 auto;text-align:center;padding:clamp(26px,4.5vw,46px) clamp(16px,4vw,48px) clamp(22px,3.5vw,34px);border-radius:24px;background:radial-gradient(120% 140% at 50% 0%,rgba(245,189,66,.24),rgba(245,189,66,.05) 60%),#16171b;border:2px solid var(--gold);box-shadow:0 0 0 6px rgba(245,189,66,.10),0 18px 60px -12px rgba(245,189,66,.45);animation:tlglow 2.6s ease-in-out infinite}
-.tl-kick{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:#E53935;color:#fff;font:800 12.5px/1.2 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px;box-shadow:0 6px 20px -6px rgba(229,57,53,.7)}
+.tl-kick{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;background:var(--gold);color:#101114;font:800 12.5px/1.2 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px;box-shadow:0 6px 20px -6px rgba(245,189,66,.6)}
 .tl-h{margin:0;font:800 clamp(30px,5.6vw,62px)/1.08 var(--head);letter-spacing:-.03em;color:#fff;text-transform:uppercase;text-wrap:balance}
 .tl-h mark{background:linear-gradient(90deg,var(--gold2),var(--gold) 60%,var(--goldd));color:#101114;padding:.02em .22em;border-radius:.16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .tl-down{display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:var(--gold);font:700 14px/1 Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none}
@@ -106,10 +106,10 @@ section{position:relative}
 /* ---------- Botões ---------- */
 .btn{position:relative;overflow:hidden;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:62px;padding:16px 30px;border-radius:14px;
  background:linear-gradient(180deg,var(--green2),var(--green));color:var(--greenTxt);font:800 17px/1.1 var(--head);letter-spacing:.02em;text-transform:uppercase;text-decoration:none;
- box-shadow:0 0 0 1px rgba(255,255,255,.18) inset,0 14px 34px -10px rgba(25,199,106,.65),0 2px 0 #0f8c49;transition:transform .25s var(--ease),box-shadow .25s var(--ease),filter .25s}
+ box-shadow:0 0 0 1px rgba(255,255,255,.18) inset,0 14px 34px -10px rgba(245,189,66,.65),0 2px 0 #B9811A;transition:transform .25s var(--ease),box-shadow .25s var(--ease),filter .25s}
 .btn svg{width:20px;height:20px;flex:none;transition:transform .25s var(--ease)}
 .btn::after{content:"";position:absolute;z-index:-1;top:0;bottom:0;left:-60%;width:45%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-18deg);animation:shine 4.2s ease-in-out infinite 1.2s}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.05);box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 20px 44px -10px rgba(25,199,106,.75),0 2px 0 #0f8c49}
+.btn:hover{transform:translateY(-2px);filter:brightness(1.05);box-shadow:0 0 0 1px rgba(255,255,255,.25) inset,0 20px 44px -10px rgba(245,189,66,.75),0 2px 0 #B9811A}
 .btn:hover svg{transform:translateX(4px)}
 .btn:active{transform:translateY(1px)}
 .btn:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
@@ -150,7 +150,7 @@ section{position:relative}
 .hero .sub{margin-top:20px;font-size:clamp(17px,1.55vw,19.5px);color:var(--txt);max-width:560px}
 .checks{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;max-width:600px}
 .checks li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.4;color:#EDEEF1;font-weight:500}
-.ck{flex:none;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:rgba(25,199,106,.14);color:var(--green);margin-top:1px}
+.ck{flex:none;width:22px;height:22px;border-radius:7px;display:grid;place-items:center;background:rgba(245,189,66,.14);color:var(--green);margin-top:1px}
 .ck svg{width:13px;height:13px}
 .checks li.bn{color:var(--gold2);grid-column:1/-1}
 .checks li.bn .ck{background:rgba(245,189,66,.14);color:var(--gold)}
@@ -170,7 +170,7 @@ section{position:relative}
 .chip small{display:block;font-size:11.5px;color:var(--mut);font-weight:500}
 .chip.c1{top:8%;right:-3%;animation:float 6s ease-in-out infinite .6s}
 .chip.c2{top:46%;right:-6%;animation:float 6.5s ease-in-out infinite 1.4s}
-.chip.c2 .ci{background:rgba(25,199,106,.14);color:var(--green)}
+.chip.c2 .ci{background:rgba(245,189,66,.14);color:var(--green)}
 @keyframes float{50%{translate:0 -10px}}
 
 /* faixa de números */
@@ -612,6 +612,46 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
  .js .rv{opacity:1;transform:none}
 }
+
+/* ---------- Barra de aviso + topo com vídeo ---------- */
+.ann{background:var(--gold);color:#101114;text-align:center;font:800 13px/1.3 Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;padding:9px 14px;position:relative;z-index:60}
+.ann b{font-weight:900}
+.top{top:auto!important}
+.topline{padding:84px 0 0!important}
+.tl-box{animation:none!important;padding:clamp(24px,4vw,44px) clamp(14px,4vw,48px)!important}
+.tl-h{font-size:clamp(26px,4.6vw,50px)!important;line-height:1.24!important;text-transform:none!important;margin-top:4px}
+.tl-sub{max-width:720px;margin:18px auto 0;color:var(--txt);font-size:clamp(16px,1.7vw,19px)}
+.tl-sub b{color:#fff}
+.vwrap{margin:28px auto 6px;width:min(360px,100%);position:relative}
+.vbox{position:relative;border-radius:22px;overflow:hidden;background:#000;border:2px solid var(--gold);box-shadow:0 0 0 6px rgba(245,189,66,.12),0 24px 60px -16px rgba(245,189,66,.45);aspect-ratio:9/16}
+.vbox video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+.vplay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:12px;padding:0 16px 26px;border:0;cursor:pointer;color:#fff;font:800 15px/1.2 Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.8))}
+.vplay i{width:78px;height:78px;border-radius:50%;background:var(--gold);color:#101114;display:grid;place-items:center;box-shadow:0 0 0 0 rgba(245,189,66,.6);animation:vpulse 1.8s infinite}
+.vplay i svg{width:34px;height:34px;margin-left:5px}
+.vbox.playing .vplay{display:none}
+@keyframes vpulse{70%{box-shadow:0 0 0 22px rgba(245,189,66,0)}100%{box-shadow:0 0 0 0 rgba(245,189,66,0)}}
+.vcap{margin-top:14px;font:700 13px/1.3 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--gold)}
+.tl-cta{margin-top:26px}
+.tl-cta .micro{justify-content:center}
+@media (prefers-reduced-motion:reduce){.vplay i{animation:none}}
+@media (max-width:640px){.ann{font-size:11px}.topline{padding-top:70px!important}}
+
+/* ---------- Relembrando + duas opções ---------- */
+.recap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.recap>div{background:var(--bg);border:1px solid var(--line2);border-radius:20px;padding:26px 24px}
+.recap b{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:var(--gold);color:#101114;font:800 19px/1 var(--head);margin-bottom:16px}
+.recap h3{font-size:19px;margin-bottom:8px}
+.recap p{font-size:15.5px;color:var(--txt)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:8px}
+.two>div{border-radius:22px;padding:30px 28px;border:1px solid var(--line)}
+.two .o1{background:var(--g1)}
+.two .o2{background:linear-gradient(160deg,rgba(245,189,66,.18),rgba(245,189,66,.04) 70%),#16171b;border:2px solid var(--gold)}
+.two h3{margin-bottom:12px;color:var(--gold)}
+.two p{font-size:16px}
+.flinks{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 18px;padding:0;list-style:none}
+.flinks a{color:var(--txt);text-decoration:none;font-size:14.5px}
+.flinks a:hover{color:var(--gold)}
+@media (max-width:860px){.recap{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -653,6 +693,7 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
  </defs>
 </svg>
 
+<div class="ann" id="barratopo"><b>Kit Gesseiro de Sucesso</b> · planilha de preços + orçamento em PDF + e-book · <b>R$ 19,90</b> pagamento único</div>
 <!-- ================= TOPO ================= -->
 <header class="top">
  <div class="wrap">
@@ -668,7 +709,23 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
 </header>
 
 <main>
-<div class="topline"><div class="wrap"><div class="tl-box"><span class="tl-kick">⚠ Atenção, gesseiro, drywall e pintor</span><p class="tl-h">Leia a página e aprenda o passo a passo para <mark>fechar mais clientes</mark></p><a class="tl-down" href="#prova">Continue lendo<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></div></div></div>
+<div class="topline"><div class="wrap"><div class="tl-box">
+ <span class="tl-kick">⚠ Atenção, gesseiro, drywall e pintor</span>
+ <h1 class="tl-h">Não basta ser bom no que faz. <mark>Faça as pessoas certas conhecerem o seu trabalho.</mark></h1>
+ <p class="tl-sub">Aperte o play e veja como <b>saber quanto cobrar</b>, <b>apresentar um orçamento de empresa</b> e <b>divulgar seu serviço na internet</b> pode abrir novas oportunidades de orçamento.</p>
+ <div class="vwrap">
+  <div class="vbox" id="vbox">
+   <video id="vsl" src="assets/vsl-topo.mp4" poster="assets/vsl-poster.jpg" playsinline preload="metadata" controlslist="nodownload"></video>
+   <button class="vplay" id="vplay" type="button" aria-label="Assistir o vídeo"><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg></i>Toque para assistir com som</button>
+  </div>
+  <p class="vcap">▲ Assista até o final</p>
+ </div>
+ <div class="tl-cta">
+  <a class="btn lg buy" href="https://pay.kiwify.com.br/dvQrFSS">Quero meu kit agora<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+  <p class="micro"><span><svg><use href="#i-check"/></svg>Pagamento único</span><span><svg><use href="#i-pix"/></svg>Pix ou cartão</span><span><svg><use href="#i-shield"/></svg>Garantia de 7 dias</span></p>
+ </div>
+ <a class="tl-down" href="#prova">Veja as conversas reais<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+</div></div></div>
 <!-- ================= PROVA REAL ================= -->
 <section class="band proof grain" id="prova" aria-labelledby="h-prova">
  <div class="wrap pg">
@@ -710,7 +767,7 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
  <div class="wrap hg">
   <div class="hcopy">
    <span class="tag"><i aria-hidden="true"></i>Para gesseiros, drywall e pintores</span>
-   <h1 id="h-hero">Você sabe fazer o serviço. Agora precisa saber <span class="gd">como cobrar e conseguir mais clientes.</span></h1>
+   <h2 id="h-hero" style="font-size:clamp(33px,5.1vw,62px);line-height:1.04">Você sabe fazer o serviço. Agora precisa saber <span class="gd">como cobrar e conseguir mais clientes.</span></h2>
    <p class="sub">Tenha um orçamento profissional, saiba quanto cobrar e receba oportunidades de novos clientes através da divulgação na internet.</p>
    <ul class="checks">
     <li><span class="ck"><svg><use href="#i-check"/></svg></span>Planilha automática para calcular seus preços.</li>
@@ -1070,6 +1127,25 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
  </div>
 </section>
 
+<!-- ================= RELEMBRANDO ================= -->
+<section class="band" aria-labelledby="h-rec">
+ <div class="wrap">
+  <div class="sh center rv">
+   <span class="eyebrow">Relembrando</span>
+   <h2 id="h-rec">O que você leva no <span class="gd">Kit Gesseiro de Sucesso</span></h2>
+  </div>
+  <div class="recap rv">
+   <div><b>1</b><h3>Planilha automática</h3><p>Você muda só os campos amarelos e ela calcula o preço por m².</p></div>
+   <div><b>2</b><h3>Mensagens de WhatsApp</h3><p>Respostas prontas para apresentar valores, negociar e fazer acompanhamento.</p></div>
+   <div><b>3</b><h3>Orçamento em PDF</h3><p>Modelo com a sua marca e 3 opções de contratação para enviar ao cliente.</p></div>
+   <div><b>4</b><h3>E-book Gesso Lucrativo</h3><p>20 dicas práticas para divulgar seu serviço e ser encontrado na internet.</p></div>
+   <div><b>5</b><h3>Bônus de divulgação</h3><p>Campanha para captar contatos de pessoas interessadas, conforme as condições informadas no acesso.</p></div>
+   <div><b>6</b><h3>Garantia de 7 dias</h3><p>Conheça o material e, se não fizer sentido para você, peça o reembolso no prazo.</p></div>
+  </div>
+  <p class="center rv" style="margin-top:40px"><a class="btn lg buy" href="https://pay.kiwify.com.br/dvQrFSS">Quero meu kit agora<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+ </div>
+</section>
+
 <!-- ================= PARA QUEM ================= -->
 <section class="band alt" aria-labelledby="h-who">
  <div class="wrap">
@@ -1103,6 +1179,21 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
    <p class="lead">Nosso objetivo é ajudar profissionais da construção civil a utilizarem ferramentas digitais de forma prática e acessível.</p>
    <a class="ghost" href="https://instagram.com/lucas_impact.midia" target="_blank" rel="noopener"><svg width="18" height="18" aria-hidden="true"><use href="#i-ig"/></svg>Siga @lucas_impact.midia</a>
   </div>
+ </div>
+</section>
+
+<!-- ================= DUAS OPÇÕES ================= -->
+<section class="band alt" aria-labelledby="h-two">
+ <div class="wrap">
+  <div class="sh center rv">
+   <span class="eyebrow">Você decide</span>
+   <h2 id="h-two">Neste momento você tem <span class="gd">duas opções.</span></h2>
+  </div>
+  <div class="two rv">
+   <div class="o1"><h3 style="color:#fff">Continuar como está</h3><p>Seguir calculando no olho, mandando orçamento improvisado e esperando só as indicações. Funciona para muita gente, mas as pessoas que procuram o serviço na internet podem acabar conhecendo outro profissional.</p></div>
+   <div class="o2"><h3>Dar o próximo passo</h3><p>Organizar seus preços, apresentar um orçamento profissional e aprender a divulgar seu serviço para mais gente conhecer o seu trabalho. Por R$ 19,90, pagamento único, com 7 dias de garantia.</p></div>
+  </div>
+  <p class="center rv" style="margin-top:36px"><a class="btn lg buy" href="https://pay.kiwify.com.br/dvQrFSS">Quero dar o próximo passo<svg aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
  </div>
 </section>
 
@@ -1202,6 +1293,7 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
    <a class="logo" href="#" aria-label="Lucas Impact Mídia — voltar ao topo"><svg style="color:var(--gold)" aria-hidden="true"><use href="#i-bolt"/></svg><span><b>LUCAS</b><small>IMPACT MÍDIA</small></span></a>
    <a class="ig" href="https://instagram.com/lucas_impact.midia" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-ig"/></svg>@lucas_impact.midia</a>
   </div>
+  <ul class="flinks"><li><a href="#prova">Conversas reais</a></li><li><a href="#kit">O que você recebe</a></li><li><a href="#bonus">Bônus</a></li><li><a href="#por-dentro">Por dentro do kit</a></li><li><a href="#oferta">Oferta</a></li><li><a href="#final">Garantia</a></li><li><a href="#barratopo">Voltar ao topo</a></li></ul>
   <p>Lucas Impact Mídia · soluções digitais para gesseiros, drywall e pintores.</p>
   <p class="legal">Os resultados de cada profissional dependem da sua região, do seu serviço e do seu atendimento. O bônus de divulgação entrega contatos de potenciais clientes interessados, sem garantia de contratação. Este site não faz parte do Facebook, Instagram ou Meta Platforms, Inc., nem é endossado por essas empresas. © <span id="yr">2026</span> Lucas Impact Mídia.</p>
  </div>
@@ -1251,6 +1343,14 @@ footer .legal{font-size:12.5px;line-height:1.6;color:#7d828c}
  };
  scrs.forEach(fit);
  if('ResizeObserver' in window){ var ro = new ResizeObserver(function(es){ es.forEach(function(e){ fit(e.target); }); }); scrs.forEach(function(el){ ro.observe(el); }); }
+
+ /* Vídeo do topo: toque no botão inicia com som */
+ var v=d.getElementById('vsl'), vb=d.getElementById('vbox'), vp=d.getElementById('vplay');
+ if(v&&vp){
+  vp.addEventListener('click',function(){ v.muted=false; v.controls=true; v.play(); });
+  v.addEventListener('play',function(){ vb.classList.add('playing'); if(typeof fbq==='function'&&!v._t){v._t=1;fbq('trackCustom','VideoPlay');} });
+  v.addEventListener('ended',function(){ vb.classList.remove('playing'); });
+ }
 
  /* Animações de entrada */
  var rv = d.querySelectorAll('.rv');
